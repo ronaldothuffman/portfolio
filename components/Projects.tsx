@@ -12,7 +12,7 @@ const Projects = () => {
       technologies: ['Python', 'RAG', 'MCP', 'Random Forest', 'XGBoost', 'Ethereum', 'Aave', 'Uniswap', 'Vector Search'],
       githubUrl: '#',
       liveUrl: '#',
-      image: 'https://c1.wallpaperflare.com/preview/449/7/697/business-computer-security-currency.jpg',
+      image: '/background/business-computer-security-currency.jpg',
       featured: true
     },
     {
@@ -21,7 +21,7 @@ const Projects = () => {
       technologies: ['Python', 'GPT-3.5', 'Vector Databases', 'RAG', 'PostgreSQL', 'MCP', 'HyDE', 'Sentence Transformers'],
       githubUrl: '#',
       liveUrl: '#',
-      image: 'https://c0.wallpaperflare.com/preview/810/376/64/care-connection-device-diagnosis.jpg',
+      image: '/background/care-connection-device-diagnosis.jpg',
       featured: true
     },
     {
@@ -30,7 +30,7 @@ const Projects = () => {
       technologies: ['Apache Spark', 'AWS EMR', 'Kafka', 'S3', 'Glue', 'PySpark', 'AWS Step Functions', 'CloudWatch', 'IAM', 'KMS'],
       githubUrl: '#',
       liveUrl: '#',
-      image: 'https://c1.wallpaperflare.com/preview/421/798/360/basket-business-carts-coins.jpg',
+      image: '/background/basket-business-carts-coins.jpg',
       featured: false
     },
     {
@@ -39,7 +39,7 @@ const Projects = () => {
       technologies: ['Python', 'LangChain', 'DSPy', 'InfluxDB', 'Weaviate', 'RAGAS', 'Mixtral-13B', 'QLoRA', 'ORPO', 'AWS SageMaker'],
       githubUrl: '#',
       liveUrl: '#',
-      image: 'https://c4.wallpaperflare.com/wallpaper/443/5/186/bot-cellphone-chat-bot-chatbot-wallpaper-preview.jpg',
+      image: '/background/bot-cellphone-chat-bot-chatbot-wallpaper-preview.jpg',
       featured: false
     },
     {
@@ -48,7 +48,7 @@ const Projects = () => {
       technologies: ['Python', 'ALS/SVD', 'CuMF', 'Apache Airflow', 'Kubeflow', 'AWS EKS', 'Spark', 'Redshift', 'MLflow', 'Seldon Core', 'DynamoDB', 'Elasticsearch'],
       githubUrl: '#',
       liveUrl: '#',
-      image: 'https://c0.wallpaperflare.com/preview/876/1004/860/shopping-online-e-commerce-fashion.jpg',
+      image: '/background/shopping-online-e-commerce-fashion.jpg',
       featured: false
     },
     {
@@ -57,7 +57,7 @@ const Projects = () => {
       technologies: ['AWS SageMaker', 'ECS', 'ECR', 'Fargate', 'Lambda', 'API Gateway', 'CloudWatch', 'CodeBuild', 'CodePipeline', 'MLflow', 'Aurora Serverless', 'RDS MySQL', 'Docker', 'PrivateLink', 'IAM', 'Cognito'],
       githubUrl: '#',
       liveUrl: '#',
-      image: 'https://c1.wallpaperflare.com/preview/722/538/350/interior-minimal-white-workspace-thumbnail.jpg',
+      image: '/background/workshop-pens-post-it-note-sticky-note.jpg',
       featured: false
     }
   ]

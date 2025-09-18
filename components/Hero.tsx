@@ -79,7 +79,7 @@ const Hero = () => {
               <Linkedin className="w-6 h-6 text-white" />
             </a>
             <a
-              href="https://github.com/ronaldtang"
+              href="https://github.com/ai-joon"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-gray-800 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110 group"
@@ -93,7 +93,7 @@ const Hero = () => {
               <Mail className="w-6 h-6 text-white" />
             </a>
             <a
-              href="tel:+13302933308"
+              href="tel:+1 510 291 8453"
               className="p-3 rounded-full bg-gray-800 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110 group"
             >
               <Phone className="w-6 h-6 text-white" />
